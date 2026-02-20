@@ -1,0 +1,41 @@
+================================================================================
+                        SKYWINGS DEPLOYMENT INSTRUCTIONS
+================================================================================
+
+I have opened the InfinityFree login page and your project folder for you. 
+Since I cannot access your personal account, you must perform these final steps:
+
+STEP 1: UPLOAD THE NEW FILES
+--------------------------------------------------------------------------------
+1. Log in to InfinityFree and open the "Online File Manager".
+2. Go into the "htdocs" folder.
+3. DELETE the old "script.js" and "booking.js" files if they are there.
+4. Drag and drop the following from your project folder:
+   - The entire "api" folder
+   - "script.js"
+   - "booking.js"
+   - "manage-booking.html"
+   - "booking.html"
+
+STEP 2: SET UP THE DATABASE
+--------------------------------------------------------------------------------
+1. In InfinityFree, go to "MySQL Databases".
+2. Create a new database named "skywings" (or similar).
+3. WRITE DOWN the details displayed (Host, Username, Password, Database Name).
+4. Click "Admin" / "phpMyAdmin".
+5. Click "Import" > Choose "database.sql" from your project folder > Click "Go".
+
+STEP 3: CONNECT THE CODE (CRITICAL)
+--------------------------------------------------------------------------------
+1. In the File Manager, open the "api" folder.
+2. Edit "db.php".
+3. REPLACE the top lines with the details from Step 2:
+
+   $host = 'YOUR_MYSQL_HOSTNAME'; (e.g., sql300.infinityfree.com)
+   $dbname = 'YOUR_DB_NAME';      (e.g., if0_366251_skywings)
+   $username = 'YOUR_USERNAME';   (e.g., if0_366251)
+   $password = 'YOUR_PASSWORD';   (from your vPanel)
+
+4. Save the file.
+
+Your site is now live!
